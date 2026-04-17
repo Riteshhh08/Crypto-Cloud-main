@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>External Service</title>
+</head>
+<body>
+    <h1>External Service</h1>
+    <form action="{{ external_service_base_url }}" method="get">
+        <button type="submit">Fill user data</button>
+    </form>
+    <form action="{{ external_service_getdata_url }}" method="get">
+        <button type="submit">Get user data</button>
+    </form>
+</body>
+</html>
